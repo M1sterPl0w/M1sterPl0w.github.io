@@ -1,0 +1,95 @@
+:root {
+  --bg: #0c0a06;
+  --fg: #ffb000;
+  --dim: rgba(255, 176, 0, 0.6);
+  --line: rgba(255, 176, 0, 0.3);
+  --mono: ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+}
+
+* { box-sizing: border-box; }
+
+html { background: var(--bg); }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--fg);
+  font-family: var(--mono);
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+a { color: inherit; }
+
+.wrap {
+  max-width: 880px;
+  margin: 0 auto;
+  padding: 32px 20px 64px;
+}
+
+.boot { color: var(--dim); font-size: 14px; min-height: 1.6em; margin: 0 0 28px; }
+
+.hero {
+  font-size: clamp(2.6rem, 11vw, 6.2rem);
+  line-height: 0.95;
+  letter-spacing: -0.04em;
+  font-weight: 800;
+  margin: 0 0 24px;
+}
+
+.hero mark {
+  background: var(--fg);
+  color: var(--bg);
+  padding: 0 0.12em;
+}
+
+.cursor { animation: blink 1s steps(1) infinite; }
+@keyframes blink { 50% { opacity: 0; } }
+
+.lead { max-width: 52ch; color: var(--dim); margin: 0 0 28px; }
+
+.actions { display: flex; flex-wrap: wrap; gap: 12px 20px; margin-bottom: 56px; }
+
+.btn {
+  text-decoration: none;
+  padding: 4px 0;
+  border-bottom: 1px solid transparent;
+}
+.btn:hover, .btn:focus-visible { border-bottom-color: var(--fg); outline: none; }
+.btn.primary { font-weight: 700; }
+.btn[hidden] { display: none; }
+
+.ls { font-size: 1rem; font-weight: 400; color: var(--dim); margin: 0 0 12px; }
+
+.projects { list-style: none; margin: 0; padding: 0; border-top: 1px dashed var(--line); }
+
+.project {
+  display: grid;
+  grid-template-columns: 8ch 1fr;
+  gap: 4px 16px;
+  padding: 18px 0;
+  border-bottom: 1px dashed var(--line);
+}
+
+.perm { color: var(--dim); }
+.project h3 { margin: 0; font-size: 1.15rem; }
+.project h3 a, .project h3 span.name { text-decoration: none; }
+.project h3 a:hover, .project h3 a:focus-visible { background: var(--fg); color: var(--bg); outline: none; }
+.project p { margin: 4px 0 8px; max-width: 62ch; }
+.meta { color: var(--dim); font-size: 14px; }
+.badge { border: 1px solid var(--line); padding: 0 6px; margin-right: 8px; font-size: 12px; }
+.badge.live { border-color: var(--fg); }
+
+.project > .body { grid-column: 2; }
+.project > .perm { grid-column: 1; grid-row: 1; }
+
+footer { margin-top: 48px; color: var(--dim); font-size: 13px; }
+
+@media (max-width: 520px) {
+  .project { grid-template-columns: 1fr; }
+  .project > .body, .project > .perm { grid-column: 1; grid-row: auto; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cursor { animation: none; }
+}

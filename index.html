@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jeroen - I build things that work</title>
+  <meta name="description" content="Portfolio of Jeroen: web and mobile apps, packages and the occasional operating system.">
+  <meta name="theme-color" content="#0c0a06">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="wrap">
+    <p class="boot" id="boot" aria-hidden="true"></p>
+
+    <h1 class="hero">
+      I BUILD<br>
+      <mark>THINGS</mark> THAT<br>
+      WORK<span class="cursor" aria-hidden="true">_</span>
+    </h1>
+    <p class="lead">Web and mobile apps, packages, and once an operating system. Open to new projects.</p>
+
+    <nav class="actions" id="actions" aria-label="Contact">
+      <a class="btn primary" id="hire" href="https://github.com/M1sterPl0w">[ hire me ]</a>
+      <a class="btn" id="github" href="https://github.com/M1sterPl0w">[ github ]</a>
+      <a class="btn" id="linkedin" href="#" hidden>[ linkedin ]</a>
+    </nav>
+
+    <section aria-labelledby="work">
+      <h2 id="work" class="ls">$ ls -l work/</h2>
+      <ul class="projects" id="projects"></ul>
+      <noscript><p>Enable JavaScript to see the project list, or visit <a href="https://github.com/M1sterPl0w">github.com/M1sterPl0w</a>.</p></noscript>
+    </section>
+
+    <footer>
+      <p>Private projects are shown without code. &copy; <span id="year"></span></p>
+    </footer>
+  </main>
+  <script src="projects.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
