@@ -30,17 +30,20 @@ a { color: inherit; }
 .boot { color: var(--dim); font-size: 14px; min-height: 1.6em; margin: 0 0 28px; }
 
 .hero {
-  font-size: clamp(2.6rem, 11vw, 6.2rem);
-  line-height: 0.95;
-  letter-spacing: -0.04em;
-  font-weight: 800;
-  margin: 0 0 24px;
+  font-size: clamp(2.2rem, 9vw, 5rem);
+  line-height: 1.12;
+  letter-spacing: -0.02em;
+  font-weight: 700;
+  margin: 0 0 28px;
 }
 
 .hero mark {
+  display: inline-block;
+  line-height: 1;
   background: var(--fg);
   color: var(--bg);
-  padding: 0 0.12em;
+  padding: 0.04em 0.14em;
+  margin: 0.04em 0;
 }
 
 .cursor { animation: blink 1s steps(1) infinite; }
