@@ -16,9 +16,9 @@ window.SITE = {
       dir: "epicycle",
       pitch: "Route generator for road cycling, motorcycling, car and hiking. Shortest, fastest, nicest and roundtrip routes with GPX export, on OpenStreetMap data and my own routing engine.",
       tags: [".NET 10", "PWA", "OpenStreetMap"],
-      status: "soon",
-      url: null,
-      linkLabel: "launching soon",
+      status: "live",
+      url: "https://epicycle.jjonkman.nl/",
+      linkLabel: "epicycle.jjonkman.nl",
     },
     {
       dir: "whatismykey",
